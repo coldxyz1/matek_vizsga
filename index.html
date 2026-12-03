@@ -2,13 +2,15 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#142d2c"><meta name="description" content="Matematika vizsgafelkészítés az alapoktól. 64 eredeti részfeladat az A–D mintavizsgákból, részletes levezetésekkel, képlettárral és próba-vizsgával.">
+<meta name="theme-color" content="#3e63dd"><meta name="description" content="Matematika vizsgafelkészítés az alapoktól. 64 eredeti részfeladat az A–D mintavizsgákból, részletes levezetésekkel, képlettárral és próba-vizsgával.">
 <title>MatekMűhely · Vizsgára, az alapoktól</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/katex.min.css?v=0.16.22"><link rel="stylesheet" href="style.css">
-<script defer src="vendor/katex.min.js?v=0.16.22"></script><script defer src="data.js"></script><script defer src="data-c.js"></script><script defer src="data-d.js"></script><script defer src="lessons.js"></script><script defer src="app.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="vendor/katex.min.css?v=0.16.22"><link rel="stylesheet" href="vendor/ui-theme.css?v=ui2"><link rel="stylesheet" href="vendor/inter/inter.css"><link rel="stylesheet" href="style.css?v=ui2"><link rel="stylesheet" href="redesign.css?v=ui2">
+<script defer src="vendor/katex.min.js?v=0.16.22"></script><script defer src="vendor/ui-components.js?v=ui2"></script><script defer src="data.js"></script><script defer src="data-c.js"></script><script defer src="data-d.js"></script><script defer src="lessons.js"></script><script defer src="app.js?v=ui2"></script>
 </head><body>
 <a class="skip" href="#content" data-scroll="content">Ugrás a tartalomra</a>
+<button class="nav-backdrop" data-close-menu aria-label="Menü bezárása" tabindex="-1"></button>
 <aside id="sidebar" class="sidebar" aria-label="Fő navigáció"></aside>
-<div class="shell"><header class="topbar"><button class="menu-toggle icon-btn" aria-label="Menü megnyitása" aria-expanded="false" id="menuToggle">☰</button><div class="breadcrumb" id="breadcrumb">A te tanulótered</div><div class="top-right"><span class="course-label">MATEMATIKA I.</span><span class="avatar" aria-label="Saját tanulótér">M</span></div></header><main id="content" tabindex="-1"></main><footer>MatekMűhely <span>·</span> A megértéstől az önálló megoldásig.</footer></div>
+<div class="shell"><header class="topbar"><button class="menu-toggle icon-btn" aria-label="Menü megnyitása" aria-expanded="false" id="menuToggle">☰</button><div class="breadcrumb" id="breadcrumb">A te tanulótered</div><div class="top-right"><button class="quick-open" data-command aria-label="Gyorskereső megnyitása"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><span>Keresés a tananyagban</span><kbd>Ctrl K</kbd></button><span class="course-label">MATEMATIKA I.</span></div></header><main id="content" tabindex="-1"></main><footer>MatekMűhely <span>·</span> A megértéstől az önálló megoldásig.</footer></div>
+<wa-dialog id="quickSearch" label="Keresés a tananyagban" without-header><div class="command-top"><label class="sr-only" for="commandInput">Feladat vagy tananyag keresése</label><input id="commandInput" type="search" placeholder="Feladat, témakör vagy képlet…" autocomplete="off" autofocus><button class="command-close" data-close-command aria-label="Keresés bezárása">Esc</button></div><div class="command-section" id="commandHint">Gyakori kiindulópontok</div><div id="commandResults"></div><div class="command-footer"><span><kbd>↑</kbd><kbd>↓</kbd> választás</span><span><kbd>Enter</kbd> megnyitás</span><span><kbd>Esc</kbd> bezárás</span></div></wa-dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 </body></html>

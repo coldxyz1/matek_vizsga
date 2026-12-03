@@ -1,0 +1,18 @@
+MatekMűhely – offline vizsgafelkészítő
+
+Csomagold ki a teljes mappát, majd nyisd meg az index.html fájlt egy modern böngészővel.
+A képletekhez, ábrákhoz és tananyaghoz nincs szükség internetkapcsolatra.
+
+64 eredeti részfeladat az A–D mintavizsgákból; 14 elméleti fejezet; 212 magyarázó lépés.
+Kezdés: Kezdem az alapoktól. Gyakorlás: Vizsgafeladatok. Önálló munka: Próba-vizsga.
+
+Az eredeti PDF-ek a sources mappában vannak. A hat tanári gyakorlati megoldásgyűjtemény
+módszertani forrás; gyakorlásként csak a négy mintavizsga feladatai szerepelnek.
+A B3c és D3c kétértelmű jelölésénél mindkét matematikai értelmezés levezetése megtalálható.
+
+A jegyzetek és a haladás helyben, a böngészőben tárolódnak, nem szinkronizálódnak.
+Fájlmegnyitásnál a böngésző beállításai korlátozhatják a tartós mentést.
+A pontozás és a „Megy önállóan” jelölés önértékelés; nincs automatikus javítás.
+
+A szövegek és levezetések saját kidolgozások, nem hivatalos javítókulcsok.
+A matematikai képletek megjelenítését a csomagolt KaTeX könyvtár biztosítja.

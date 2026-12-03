@@ -8,6 +8,7 @@ Weboldal: https://coldxyz1.github.io/matek_vizsga/
 - 64 eredeti részfeladat az A–D mintavizsgákból, 212 magyarázó lépéssel.
 - Saját jegyzetek, könyvjelzők, haladáskövetés és próba-vizsga önértékeléssel.
 - Reszponzív, kék–fehér felület, lenyitható megoldási lépésekkel és `Ctrl+K` gyorskeresővel.
+- Kapcsolható sötét mód: első alkalommal a rendszer beállítását követi, utána megjegyzi a választott megjelenést.
 - A tanári gyakorlati megoldásgyűjtemények módszertani források; feladataik nincsenek a gyakorlóban.
 
 ## Használat

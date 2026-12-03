@@ -1,0 +1,170 @@
+:root {
+  color-scheme: light;
+  --graph-1: #3e63dd;
+  --graph-2: #8e4ec6;
+  --graph-3: #b86e13;
+  --graph-grid: #e4e7ef;
+  --graph-label: #6b7280;
+  --graph-axis: #a4aaba;
+  --graph-asym: #a8a2ba;
+  --graph-fill: #b5c5ff;
+  --graph-surface: #fff;
+  --graph-point-label: #2948aa;
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  min-width: 38px;
+  height: 38px;
+  padding: 8px 11px;
+  border: 1px solid #dfe5f0;
+  border-radius: 8px;
+  background: #f9fafc;
+  color: #62718a;
+  font-size: .8125rem;
+  font-weight: 550;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.theme-toggle:hover { background: #edf2fe; color: #3053c4; border-color: #bdcbf2; }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-sun { display: none; }
+[data-theme="dark"] .theme-sun { display: block; }
+[data-theme="dark"] .theme-moon { display: none; }
+@media (max-width: 1200px) {
+  .theme-toggle { width: 38px; padding: 8px; }
+  .theme-label { display: none; }
+}
+@media (max-width: 760px) {
+  .top-right { gap: 9px; }
+  .theme-toggle { width: 36px; height: 36px; min-width: 36px; }
+}
+
+@media screen {
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #101522;
+    --surface: #181f30;
+    --surface-raised: #1e273b;
+    --surface-soft: #141c2c;
+    --ink: #e5eaf5;
+    --muted: #a8b5cc;
+    --line: #303e56;
+    --white: var(--surface);
+    --accent: #4667df;
+    --accent-hover: #4d6ce0;
+    --accent-soft: #22345a;
+    --text-link: #b0c1ff;
+    --green: var(--accent);
+    --mint: var(--accent-soft);
+    --graph-1: #9db5ff;
+    --graph-2: #d3a6ff;
+    --graph-3: #f4c278;
+    --graph-grid: #303e56;
+    --graph-label: #b1bed4;
+    --graph-axis: #7788a8;
+    --graph-asym: #ada1cb;
+    --graph-fill: #5878cf;
+    --graph-surface: #141c2c;
+    --graph-point-label: #c3d1ff;
+    --wa-color-surface-default: var(--surface);
+    --wa-color-surface-raised: var(--surface-raised);
+    --wa-color-surface-lowered: var(--surface-soft);
+    --wa-color-surface-border: var(--line);
+    --wa-color-text-normal: var(--ink);
+    --wa-color-text-quiet: var(--muted);
+    --wa-color-focus: #90abff;
+    --wa-color-brand-fill-loud: var(--accent);
+    --wa-color-brand-border-loud: var(--accent);
+    --wa-color-brand-on-loud: #fff;
+    background: var(--bg);
+  }
+  [data-theme="dark"] body { background: var(--bg); color: var(--ink); }
+  [data-theme="dark"] :is(h1,h2,h3,h4,.brand,.stat-num,.stat-title,.step-title,.source-card h3) { color: var(--ink); }
+  [data-theme="dark"] :is(.sidebar,.topbar) { background: #141b2a; border-color: var(--line); }
+  [data-theme="dark"] :is(.panel,.stat,.topic-card,.lesson-card,.reading,.reading-aside,.question-panel,.task-card,.formula-card,.exam-card,.exam-group,.source-card,.graph-box,.sign-table,wa-details.step) {
+    background: var(--surface); border-color: var(--line); box-shadow: none;
+  }
+  [data-theme="dark"] :is(.brand-sub,.nav-label,.breadcrumb,.course-label,.eyebrow,.page-head p,.dashboard-heading p,.section-title p,.stat-label,.stat-num span,.topic-card p,.topic-count,.lesson-row p,.paper-row small,.paper-points,.task-id,.inline-count,.autosave,.task-source,.source-note p,.source-card p,.side-bottom,.graph-title,.graph-legend,.plot-caption,.plot-footer,footer) { color: var(--muted); }
+  [data-theme="dark"] :is(.reading p,.step-body p,.task-intro,.formula-card p,.source-explainer p,.checklist,.lesson-card p,.exam-card p) { color: #bdc9dd; }
+  [data-theme="dark"] :is(.lesson-row h3,.topic-card h3,.paper-row h3,.question-panel .label,.related h3,.solution-header h2,.formula-card h3,.exam-task label,.filters label) { color: #d1dcf0; }
+  [data-theme="dark"] :is(.section-title .link,.link,.task-source a,.reading-aside a:not(.btn),.side-progress-link) { color: var(--text-link); }
+  [data-theme="dark"] :is(.reading section,.lesson-row,.paper-row,.exam-task,.card-foot,th,td,footer) { border-color: var(--line); }
+  [data-theme="dark"] .nav a { color: #b7c4da; }
+  [data-theme="dark"] .nav a:hover { background: var(--surface-raised); color: #e5eaf5; }
+  [data-theme="dark"] .nav a.active { background: var(--accent-soft); color: #c0ceff; }
+  [data-theme="dark"] :is(.nav .badge,.nav a.active .badge) { background: #2c406a; color: #c7d4ff; }
+  [data-theme="dark"] .side-card { background: var(--surface); border-color: var(--line); }
+  [data-theme="dark"] .side-card p { color: var(--muted); }
+  [data-theme="dark"] .side-card :is(strong,.flex>span) { color: #dce5fc; }
+  [data-theme="dark"] :is(.side-card wa-progress-bar,.progress-stat wa-progress-ring) { --track-color:#35425e; --indicator-color:#91aaff; color:#c1ceff; }
+  [data-theme="dark"] :is(.stat-icon,.stat:nth-child(n) .stat-icon,.lesson-icon,.topic-symbol,.paper-letter,.command-result-icon,.step-num) { background: #23314e; border-color: #354668; color: #bacbff; }
+  [data-theme="dark"] .pill { background: #29364e; color: #c5d0e3; }
+  [data-theme="dark"] :is(.pill.green,.pill.blue,.plot-caption .pill) { background: #25375c; color: #bdceff; }
+  [data-theme="dark"] .pill.purple { background: #362d50; color: #d5c1f5; }
+  [data-theme="dark"] .pill.orange { background: #44351f; color: #f0cc90; }
+  [data-theme="dark"] .pill.success { background: #1e3c33; color: #a4dfbf; }
+  [data-theme="dark"] :is(.next-focus,.answer-card,.exam-result,.instruction,.formula-note) { background: #1b2b48; border-color: #3b527b; color: #c2d2f3; }
+  [data-theme="dark"] :is(.next-focus h3,.exam-result h2,.focus-heading,.focus-task-id) { color: #c4d2ff; }
+  [data-theme="dark"] .focus-task-id { background: #2a3c62; border-color: #405681; }
+  [data-theme="dark"] .next-focus p { color: #b8c8e5; }
+  [data-theme="dark"] .exam-result p { color: #b8c8e5 !important; }
+  [data-theme="dark"] .note { background: #362d1e; color: #e8c68b; border-color: #5c492a; }
+  [data-theme="dark"] :is(.quick-open,.theme-toggle,.icon-btn,.sidebar-close,.menu-toggle,.command-close) { background: var(--surface); color: #b9c9e6; border-color: var(--line); }
+  [data-theme="dark"] :is(.quick-open,.theme-toggle,.icon-btn,.sidebar-close,.menu-toggle,.command-close):hover { background: #263858; border-color: #5d79b5; color: #e1e9ff; }
+  [data-theme="dark"] .theme-toggle[aria-pressed="true"] { background: #243552; color: #c9d6ff; border-color: #4a6395; }
+  [data-theme="dark"] :is(.quick-open kbd,.command-footer kbd) { background: #202c42; color: #b9c7df; border-color: #3b4962; }
+  [data-theme="dark"] :is(.btn.outline,.chip) { background: var(--surface); border-color: #425574; color: #c9d6ef; }
+  [data-theme="dark"] :is(.btn.outline,.chip):hover { background: #253858; border-color: #627fb7; color: #e1e9ff; }
+  [data-theme="dark"] :is(.btn.soft,.btn.lime,.icon-btn.saved,.chip.active) { background: #253a62; border-color: #405c8e; color: #c4d3ff; }
+  [data-theme="dark"] .btn.soft:hover { background: #304b7a; }
+  [data-theme="dark"] .grade .btn.selected { background: var(--accent); color: #fff; }
+  [data-theme="dark"] :is(textarea,.filters input,.filters select,.search-wrap,.grade-input) { background: var(--surface-soft); color: var(--ink); border-color: #40516f; }
+  [data-theme="dark"] :is(textarea,.command-top input,input)::placeholder { color: #9caecb; }
+  [data-theme="dark"] .command-top input { color: var(--ink); background: transparent; }
+  [data-theme="dark"] :is(.math,.task-card .math,.formula-card .math,.plot-card .math) { background: var(--surface-soft); border-color: var(--line); color: #e0e8fb; scrollbar-color: #5b719c #1b263b; }
+  [data-theme="dark"] .math.result { background: #202f4b; border-color: #4e6a9c; border-left-color: #90aaff; }
+  [data-theme="dark"] wa-details.step::part(header) { color: var(--ink); }
+  [data-theme="dark"] wa-details.step::part(icon) { color: #b2c5ef; }
+  [data-theme="dark"] .step.locked { background: var(--surface-soft); border-color: #394960; }
+  [data-theme="dark"] .step.locked :is(h3,.step-bar) { color: var(--muted); }
+  [data-theme="dark"] .sign-table { color: #d3dff1; }
+  [data-theme="dark"] .sign-table th { color: #bacbe7; }
+  [data-theme="dark"] .sign-table caption { color: #b8c8e5 !important; }
+  [data-theme="dark"] .hero { background: #19264b; border-color: #374c7c; }
+  [data-theme="dark"] .hero h2 { color: #f1f4ff; }
+  [data-theme="dark"] .hero-graphic .plot-card { background: var(--graph-surface); border-color: #35486b; }
+  [data-theme="dark"] .hero .hero-primary { background: #e6ecff; border-color: #e6ecff; color: #233e82; }
+  [data-theme="dark"] .hero .hero-primary:hover { background: #fff; }
+  [data-theme="dark"] .hero .hero-secondary { background: #25365a; border-color: #7185b3; color: #d9e3ff; }
+  [data-theme="dark"] .plot-key { background: var(--graph-1); }
+  [data-theme="dark"] .exam-banner { background: #192b4d; border-color: #435d89; }
+  [data-theme="dark"] .exam-banner h2 { color: #e9efff; }
+  [data-theme="dark"] .timer { color: #c1d1ff; }
+  [data-theme="dark"] .status-line { color: #b8d0f7; }
+  [data-theme="dark"] wa-dialog#quickSearch::part(dialog) { background: var(--surface); color: var(--ink); border-color: #465e83; }
+  [data-theme="dark"] :is(.command-top,.command-footer) { border-color: var(--line); }
+  [data-theme="dark"] .command-footer { background: var(--surface-soft); }
+  [data-theme="dark"] .command-result { color: #d2dff7; }
+  [data-theme="dark"] :is(.command-result small,.command-type,.command-section,.command-footer,.command-empty) { color: #b0bfda; }
+  [data-theme="dark"] :is(.command-result:hover,.command-result:focus) { background: #263a5f; border-color: #4d6590; }
+  [data-theme="dark"] .empty { color: var(--muted); }
+  [data-theme="dark"] :is(.task-card,.topic-card,.lesson-card):hover { border-color: #627db7; }
+  [data-theme="dark"] :is(button,a,input,textarea,select):focus-visible { outline-color: #9db5ff; }
+}
+
+@media print {
+  .theme-toggle { display: none !important; }
+  :root.dark {
+    color-scheme: light;
+    --slate-12: #1c2024;
+    --slate-11: #60646c;
+    --wa-color-text-normal: #1c2024;
+    --wa-color-surface-default: #fff;
+    --wa-color-surface-raised: #fff;
+    --wa-color-surface-border: #ddd;
+  }
+}
